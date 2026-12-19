@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
@@ -9,30 +9,31 @@
 </head>
 <body>
   <header id="topbar">
-    <button id="btn-menu" class="btn icon-btn" type="button" tabindex="0" aria-controls="panel" aria-expanded="false" title="Menu">&#9776;</button>
+    <button id="btn-menu" class="btn icon-btn" type="button" tabindex="0" aria-controls="panel" aria-expanded="false" title="菜单">&#9776;</button>
     <div class="brand">
       <span class="brand-dot" aria-hidden="true"></span>
       <h1 class="title">LeonidasMap</h1>
       <span id="ver" class="ver"></span>
     </div>
-    <div id="lang-switch" class="lang-switch" role="group" aria-label="Idioma / Language">
-      <button id="lang-pt" class="lang-btn active" type="button" tabindex="0">PT</button>
+    <div id="lang-switch" class="lang-switch" role="group" aria-label="语言">
+      <button id="lang-zh" class="lang-btn active" type="button" tabindex="0">中文</button>
+      <button id="lang-pt" class="lang-btn" type="button" tabindex="0">PT</button>
       <button id="lang-en" class="lang-btn" type="button" tabindex="0">EN</button>
     </div>
     <div id="status" class="status" role="status" aria-live="polite">
-      <span id="st-game" class="pill pill-wait">Jogo: verificando…</span>
-      <span id="st-bridge" class="pill pill-wait">Ponte: verificando…</span>
+      <span id="st-game" class="pill pill-wait">正在检查游戏…</span>
+      <span id="st-bridge" class="pill pill-wait">正在检查连接…</span>
     </div>
   </header>
 
-  <aside id="panel" aria-label="Menu de marcadores">
+  <aside id="panel" aria-label="标记菜单">
     <!-- Top search bar -->
     <div class="panel-head">
       <div class="search-wrap">
-        <input id="search" type="search" placeholder="Buscar segredo, carta, local…" data-i18n-placeholder="searchPlaceholder" autocomplete="off" tabindex="0">
-        <button id="btn-search-clear" class="search-clear" type="button" tabindex="0" title="Limpar busca" data-i18n-title="clearSearch" hidden>&times;</button>
+        <input id="search" type="search" placeholder="搜索秘密、卡片、地点…" data-i18n-placeholder="searchPlaceholder" autocomplete="off" tabindex="0">
+        <button id="btn-search-clear" class="search-clear" type="button" tabindex="0" title="清空搜索" data-i18n-title="clearSearch" hidden>&times;</button>
       </div>
-      <div id="map-summary" class="map-summary" data-i18n="loadingMarkers">Carregando marcadores…</div>
+      <div id="map-summary" class="map-summary" data-i18n="loadingMarkers">正在加载标记…</div>
     </div>
 
     <!-- Scrollable body -->
@@ -40,7 +41,7 @@
       <!-- Search results overlay (shown only when searching) -->
       <div id="view-search" class="view-pane" hidden>
         <div class="section-bar">
-          <span id="results-title" class="section-title">Resultados</span>
+          <span id="results-title" class="section-title">结果</span>
         </div>
         <ul id="results" class="item-list"></ul>
       </div>
@@ -48,15 +49,15 @@
       <!-- Main categories view -->
       <div id="view-cats" class="view-pane">
         <div class="quick-bar">
-          <button id="btn-all" class="btn btn-sm" type="button" tabindex="0" data-i18n="selectAll">Selecionar todos</button>
-          <button id="btn-none" class="btn btn-sm" type="button" tabindex="0" data-i18n="clearMap">Limpar mapa</button>
+          <button id="btn-all" class="btn btn-sm" type="button" tabindex="0" data-i18n="selectAll">全选</button>
+          <button id="btn-none" class="btn btn-sm" type="button" tabindex="0" data-i18n="clearMap">清空地图</button>
         </div>
         <div class="batch-bar">
-          <button id="btn-pin-filtered" class="btn btn-sm btn-wide btn-accent-outline" type="button" tabindex="0">Fixar filtro no jogo</button>
+          <button id="btn-pin-filtered" class="btn btn-sm btn-wide btn-accent-outline" type="button" tabindex="0">标记筛选结果</button>
           <div id="filter-batch-hint" class="batch-hint"></div>
         </div>
 
-        <div id="group-tabs" class="group-tabs" role="tablist" aria-label="Grupos de categorias"></div>
+        <div id="group-tabs" class="group-tabs" role="tablist" aria-label="分类分组"></div>
 
         <ul id="categories" class="cat-list"></ul>
       </div>
@@ -64,10 +65,10 @@
       <!-- Category explorer view (step-by-step zoom + batch pin) -->
       <div id="view-cat-detail" class="view-pane" hidden>
         <div class="detail-head">
-          <button id="btn-cat-back" class="btn btn-sm btn-ghost" type="button" tabindex="0" data-i18n="backCats">&#8592; Categorias</button>
+          <button id="btn-cat-back" class="btn btn-sm btn-ghost" type="button" tabindex="0" data-i18n="backCats">← 分类</button>
           <div class="detail-head-right">
-            <button id="btn-cat-viewmode" class="btn btn-sm btn-accent" type="button" tabindex="0" data-i18n="viewOnMap" data-i18n-title="viewOnMapTitle" title="Fechar menu e ver pontos no mapa">Ver no mapa</button>
-            <button id="btn-cat-solo" class="btn btn-sm btn-ghost" type="button" tabindex="0" data-i18n-title="soloTitle" title="Alternar entre só esta categoria ou todas no mapa">Só esta</button>
+            <button id="btn-cat-viewmode" class="btn btn-sm btn-accent" type="button" tabindex="0" data-i18n="viewOnMap" data-i18n-title="viewOnMapTitle" title="关闭菜单并在地图上查看地点">在地图上查看</button>
+            <button id="btn-cat-solo" class="btn btn-sm btn-ghost" type="button" tabindex="0" data-i18n-title="soloTitle" title="切换仅显示此类或全部类别">Só esta</button>
           </div>
         </div>
 
@@ -82,60 +83,60 @@
         <!-- Step-by-step zoom navigator -->
         <div class="stepper-card">
           <div class="stepper-nav">
-            <button id="btn-prev" class="btn btn-sm" type="button" tabindex="0" data-i18n="prevBtn">&#9664; Anterior</button>
+            <button id="btn-prev" class="btn btn-sm" type="button" tabindex="0" data-i18n="prevBtn">◀ 上一个</button>
             <span id="step-counter" class="step-counter">0 / 0</span>
-            <button id="btn-next" class="btn btn-sm" type="button" tabindex="0" data-i18n="nextBtn">Próximo &#9654;</button>
+            <button id="btn-next" class="btn btn-sm" type="button" tabindex="0" data-i18n="nextBtn">下一个 ▶</button>
           </div>
           <div id="step-current" class="step-current">
             <div class="step-name-row">
-              <div id="step-item-name" class="step-item-name">Selecione um ponto abaixo ou clique em Próximo</div>
-              <span id="step-badge" class="seen-badge" data-i18n="collectedBadge" hidden>&#10003; Coletado</span>
+              <div id="step-item-name" class="step-item-name">选择下方地点或点击下一个</div>
+              <span id="step-badge" class="seen-badge" data-i18n="collectedBadge" hidden>✓ 已收集</span>
             </div>
             <div id="step-item-desc" class="step-item-desc"></div>
             <div class="step-actions">
-              <button id="btn-step-pin" class="btn btn-sm btn-accent" type="button" tabindex="0" data-i18n="pinInGame">Fixar no jogo</button>
-              <button id="btn-step-seen" class="btn btn-sm" type="button" tabindex="0">&#10003; Coletado</button>
+              <button id="btn-step-pin" class="btn btn-sm btn-accent" type="button" tabindex="0" data-i18n="pinInGame">在游戏中标记</button>
+              <button id="btn-step-seen" class="btn btn-sm" type="button" tabindex="0">&#10003; 已收集</button>
             </div>
           </div>
         </div>
 
         <!-- Batch action -->
         <div class="batch-bar">
-          <button id="btn-pin-all-cat" class="btn btn-sm btn-wide btn-accent-outline" type="button" tabindex="0">Fixar todos no jogo</button>
+          <button id="btn-pin-all-cat" class="btn btn-sm btn-wide btn-accent-outline" type="button" tabindex="0">在游戏中全部标记</button>
           <div id="batch-hint" class="batch-hint"></div>
         </div>
 
         <ul id="cat-items" class="item-list"></ul>
-        <button id="btn-cat-more" class="btn btn-sm btn-wide" type="button" tabindex="0" hidden>Mostrar mais</button>
+        <button id="btn-cat-more" class="btn btn-sm btn-wide" type="button" tabindex="0" hidden>显示更多</button>
       </div>
     </div>
 
     <!-- Fixed footer with game actions -->
     <div class="panel-foot">
       <div class="foot-grid">
-        <button id="btn-me" class="btn btn-sm" type="button" tabindex="0" data-i18n="onMeBtn">&#9678; Em mim</button>
-        <button id="btn-clear-markers" class="btn btn-sm btn-danger-soft" type="button" tabindex="0">&#10005; Fixos (0)</button>
+        <button id="btn-me" class="btn btn-sm" type="button" tabindex="0" data-i18n="onMeBtn">◎ 定位自己</button>
+        <button id="btn-clear-markers" class="btn btn-sm btn-danger-soft" type="button" tabindex="0">&#10005; 已标记（0）</button>
       </div>
       <div class="foot-meta">
-        <label class="opt-check" for="chk-auto-remove" title="Dica no jogo: segure R1 + ↓ para apagar o marcador mais próximo (10m)">
+        <label class="opt-check" for="chk-auto-remove" title="游戏内按住 R1 并按方向键下，移除 10 米内最近的标记">
           <input id="chk-auto-remove" type="checkbox" tabindex="0">
-          <span data-i18n="autoRemove7m">Auto-remover 7m</span>
+          <span data-i18n="autoRemove7m">7 米内自动移除</span>
         </label>
         <label class="opt-check" for="chk-hide-collected">
           <input id="chk-hide-collected" type="checkbox" tabindex="0">
-          <span data-i18n="hideSeen">Ocultar vistos</span>
+          <span data-i18n="hideSeen">隐藏已查看</span>
         </label>
-        <a class="log-link" href="/api/log" target="_blank" tabindex="0">Log</a>
+        <a class="log-link" href="/api/log" target="_blank" tabindex="0">日志</a>
       </div>
       <div id="shortcut-tip" class="foot-tip">
         <span class="hud-key hud-combo hud-key-sm">R1 + &#8595;</span>
-        <span data-i18n="shortcutTip">No jogo: apaga marcador próximo (10m)</span>
+        <span data-i18n="shortcutTip">在游戏中移除 10 米内最近的标记</span>
       </div>
     </div>
   </aside>
 
   <main id="map-wrap">
-    <div id="map" tabindex="0" aria-label="Mapa"></div>
+    <div id="map" tabindex="0" aria-label="地图"></div>
 
     <!-- GTA VI style center reticle -->
     <div id="crosshair" aria-hidden="true">
@@ -144,32 +145,32 @@
     </div>
 
     <!-- Compact floating map tools (right side) -->
-    <div id="map-tools" aria-label="Ferramentas do mapa">
-      <button class="tool-btn" data-act="zoom-in" type="button" tabindex="0" data-i18n-title="zoomInTitle" title="Aproximar (R2 / +)">+</button>
-      <button class="tool-btn" data-act="zoom-out" type="button" tabindex="0" data-i18n-title="zoomOutTitle" title="Afastar (L2 / -)">&#8722;</button>
-      <button class="tool-btn" data-act="me" type="button" tabindex="0" data-i18n-title="centerMeTitle" title="Centralizar em mim (L3 / Triângulo / M)">&#9678;</button>
-      <button id="btn-pin-center" class="tool-btn tool-btn-accent" type="button" tabindex="0" data-i18n-title="pinCenterTitle" title="Fixar marcador na mira (X / Enter)">&#128204;</button>
+    <div id="map-tools" aria-label="地图工具">
+      <button class="tool-btn" data-act="zoom-in" type="button" tabindex="0" data-i18n-title="zoomInTitle" title="放大（R2 / +）">+</button>
+      <button class="tool-btn" data-act="zoom-out" type="button" tabindex="0" data-i18n-title="zoomOutTitle" title="缩小（L2 / -）">&#8722;</button>
+      <button class="tool-btn" data-act="me" type="button" tabindex="0" data-i18n-title="centerMeTitle" title="定位自己（L3 / 三角键 / M）">&#9678;</button>
+      <button id="btn-pin-center" class="tool-btn tool-btn-accent" type="button" tabindex="0" data-i18n-title="pinCenterTitle" title="在准星处标记（叉键 / 回车）">&#128204;</button>
     </div>
 
     <!-- Coordinates badge -->
     <div id="coords" aria-hidden="true"></div>
 
     <!-- GTA VI style bottom-right console/PC HUD legend -->
-    <div id="gta-hud" aria-label="Comandos do mapa">
-      <span class="hud-item hud-item-tip" id="hud-clear-near" hidden><span class="hud-key hud-combo">R1 + &#8595;</span><span class="hud-lbl" data-i18n="hudClearNear">No jogo: apagar próximo (10m)</span></span>
-      <span class="hud-item" id="hud-step" hidden><span class="hud-key">&#8592; &#8594; / L1 R1</span><span class="hud-lbl" data-i18n="hudStep">Anterior / Próximo</span></span>
-      <span class="hud-item"><span class="hud-key">L</span><span class="hud-lbl" data-i18n="hudMove">Mover</span></span>
-      <span class="hud-item"><span class="hud-key">L2 / R2</span><span class="hud-lbl" data-i18n="hudZoom">Zoom</span></span>
-      <button class="hud-item" id="hud-me" type="button" tabindex="-1"><span class="hud-key">L3</span><span class="hud-lbl"><span data-i18n="hudMe">Em mim</span> <small>(M)</small></span></button>
-      <button class="hud-item" id="hud-menu" type="button" tabindex="-1"><span class="hud-key hud-sq">&#9633;</span><span class="hud-lbl"><span data-i18n="hudLegend">Legenda</span> <small>(F)</small></span></button>
-      <button class="hud-item" id="hud-pin" type="button" tabindex="-1"><span class="hud-key hud-x">&#10005;</span><span class="hud-lbl"><span data-i18n="hudPin">Fixar</span> <small>(Enter)</small></span></button>
-      <button class="hud-item" id="hud-back" type="button" tabindex="-1"><span class="hud-key hud-o">&#9675;</span><span class="hud-lbl" data-i18n="hudBack">Voltar</span></button>
+    <div id="gta-hud" aria-label="地图操作">
+      <span class="hud-item hud-item-tip" id="hud-clear-near" hidden><span class="hud-key hud-combo">R1 + &#8595;</span><span class="hud-lbl" data-i18n="hudClearNear">游戏内移除最近标记（10 米内）</span></span>
+      <span class="hud-item" id="hud-step" hidden><span class="hud-key">&#8592; &#8594; / L1 R1</span><span class="hud-lbl" data-i18n="hudStep">上一个 / 下一个</span></span>
+      <span class="hud-item"><span class="hud-key">L</span><span class="hud-lbl" data-i18n="hudMove">移动</span></span>
+      <span class="hud-item"><span class="hud-key">L2 / R2</span><span class="hud-lbl" data-i18n="hudZoom">缩放</span></span>
+      <button class="hud-item" id="hud-me" type="button" tabindex="-1"><span class="hud-key">L3</span><span class="hud-lbl"><span data-i18n="hudMe">定位</span> <small>(M)</small></span></button>
+      <button class="hud-item" id="hud-menu" type="button" tabindex="-1"><span class="hud-key hud-sq">&#9633;</span><span class="hud-lbl"><span data-i18n="hudLegend">图例</span> <small>(F)</small></span></button>
+      <button class="hud-item" id="hud-pin" type="button" tabindex="-1"><span class="hud-key hud-x">&#10005;</span><span class="hud-lbl"><span data-i18n="hudPin">标记</span> <small>(Enter)</small></span></button>
+      <button class="hud-item" id="hud-back" type="button" tabindex="-1"><span class="hud-key hud-o">&#9675;</span><span class="hud-lbl" data-i18n="hudBack">返回</span></button>
     </div>
 
     <!-- Mobile bottom viewer bar (Modo Visualização) -->
-    <div id="mobile-viewer" hidden aria-label="Modo visualização">
+    <div id="mobile-viewer" hidden aria-label="浏览模式">
       <div class="mv-top">
-        <button id="mv-prev" class="mv-nav" type="button" tabindex="0" data-i18n-title="prevShort" title="Anterior">&#9664;</button>
+        <button id="mv-prev" class="mv-nav" type="button" tabindex="0" data-i18n-title="prevShort" title="上一个">&#9664;</button>
         <div class="mv-info">
           <div class="mv-cat-row">
             <span id="mv-dot" class="cat-dot"></span>
@@ -178,12 +179,12 @@
           </div>
           <div id="mv-name" class="mv-name"></div>
         </div>
-        <button id="mv-next" class="mv-nav" type="button" tabindex="0" data-i18n-title="nextShort" title="Próximo">&#9654;</button>
+        <button id="mv-next" class="mv-nav" type="button" tabindex="0" data-i18n-title="nextShort" title="下一个">&#9654;</button>
       </div>
       <div class="mv-actions">
-        <button id="mv-pin" class="btn btn-sm btn-accent" type="button" tabindex="0" data-i18n="mvPin">&#128204; Fixar</button>
-        <button id="mv-seen" class="btn btn-sm" type="button" tabindex="0">&#10003; Visto</button>
-        <button id="mv-menu" class="btn btn-sm btn-ghost" type="button" tabindex="0">&#9776; Menu</button>
+        <button id="mv-pin" class="btn btn-sm btn-accent" type="button" tabindex="0" data-i18n="mvPin">📌 标记</button>
+        <button id="mv-seen" class="btn btn-sm" type="button" tabindex="0">&#10003; 已查看</button>
+        <button id="mv-menu" class="btn btn-sm btn-ghost" type="button" tabindex="0">&#9776; 菜单</button>
       </div>
     </div>
   </main>

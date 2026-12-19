@@ -28,8 +28,113 @@
     calibration: { points: [] },
     ui: { playerPollMs: 1000, statusPollMs: 3000, panStepPx: 200 }
   };
-  var lang = 'pt';
+  var lang = 'zh';
   var I18N = {
+    zh: {
+    "searchPlaceholder": "搜索秘密、卡片、地点…",
+    "clearSearch": "清空搜索",
+    "loadingMarkers": "正在加载标记…",
+    "selectAll": "全选",
+    "clearMap": "清空地图",
+    "backCats": "← 分类",
+    "viewOnMap": "在地图上查看",
+    "viewOnMapTitle": "关闭菜单并在地图上查看地点",
+    "soloThis": "仅此类",
+    "soloAll": "显示全部",
+    "soloTitle": "切换仅显示此类或全部类别",
+    "prevBtn": "◀ 上一个",
+    "nextBtn": "下一个 ▶",
+    "prevShort": "上一个",
+    "nextShort": "下一个",
+    "collectedBadge": "✓ 已收集",
+    "pinInGame": "在游戏中标记",
+    "unmarkSeen": "取消已查看",
+    "onMeBtn": "◎ 定位自己",
+    "autoRemove7m": "7 米内自动移除",
+    "hideSeen": "隐藏已查看",
+    "zoomInTitle": "放大（R2 / +）",
+    "zoomOutTitle": "缩小（L2 / -）",
+    "centerMeTitle": "定位自己（L3 / 三角键 / M）",
+    "pinCenterTitle": "在准星处标记（叉键 / 回车）",
+    "hudMenu": "菜单",
+    "hudLegend": "图例",
+    "hudMove": "移动",
+    "hudZoom": "缩放",
+    "hudPin": "标记",
+    "hudMe": "定位",
+    "hudBack": "返回",
+    "hudStep": "上一个 / 下一个",
+    "hudClearNear": "游戏内移除最近标记（10 米内）",
+    "shortcutTip": "在游戏中移除 10 米内最近的标记",
+    "mvPin": "📌 标记",
+    "mvSeen": "✓ 已查看",
+    "mvMark": "✓ 标为已查看",
+    "mvTapNext": "点按 ▶ 查看第一个地点",
+    "noPointsCat": "此分类暂无地点。",
+    "stepPrompt": "点击下一个或下方条目以放大查看",
+    "collectedSuffix": "（已查看或收集）",
+    "popupSeen": "✓ 已查看或收集",
+    "popupPin": "在游戏中标记",
+    "popupMarkSeen": "✓ 标为已查看或收集",
+    "popupRemove": "移除游戏内标记",
+    "popupAutoRemove": "进入 {n} 米范围时自动移除",
+    "popupFixed": "已在游戏地图上标记",
+    "summaryMap": "已显示 {vis} / {total} 个地点",
+    "showOnMap": "在地图上显示",
+    "hideFromMap": "从地图隐藏",
+    "exploreCat": "筛选并浏览{name}",
+    "filterBatchZero": "标记筛选结果（0 个待标记）",
+    "filterBatchZeroHint": "请选择至少一个含未收集地点的分类。",
+    "filterBatchAll": "标记筛选结果（{n}）",
+    "filterBatchAllHint": "在游戏中标记筛选出的所有待处理地点。",
+    "filterBatchNearest": "标记最近的 {n} 个（共 {total} 个）",
+    "filterBatchNearestHint": "为避免游戏崩溃，同时最多标记 {max} 个地点。",
+    "catBatchDone": "全部已查看或收集 ✓",
+    "catBatchDoneHint": "此分类的所有地点均已收集。",
+    "catBatchAll": "在游戏中全部标记（{n}）",
+    "catBatchAllHint": "在游戏中标记尚未收集的所有地点。",
+    "catBatchNext": "标记接下来 {n} 个（上限 {max}）",
+    "catBatchNextHint": "同时最多标记 {max} 个地点，跳过已收集地点。",
+    "batchProgress": "标记中 {i}/{total}…（点击停止）",
+    "batchNone": "没有待标记的地点。",
+    "batchLimit": "已达到 {max} 个标记的上限，请先点击“已标记”清除。",
+    "batchStopped": "已标记 {n} 个后停止：{err}",
+    "batchDone": "已在游戏中标记 {n} 个地点。",
+    "detailSub": "{count} 个地点 · 已查看 {seen} 个 · {group}",
+    "hiddenTag": "（已隐藏）",
+    "pinTooltip": "在游戏地图上标记",
+    "unmarkTooltip": "取消已查看或收集",
+    "markTooltip": "标为已查看或收集",
+    "showMore": "显示更多（剩余 {n} 个）",
+    "resultsTitle": "搜索结果（{n}）",
+    "resultsEmpty": "未找到标记。",
+    "resultsRefine": "请缩小搜索范围以查看其他结果。",
+    "fixedCount": "✕ 已标记（{n}）",
+    "defaultMarker": "标记",
+    "toastCollected": "✓ 已收集：{name}",
+    "toastUnmarked": "已取消标记：{name}",
+    "toastPinned": "已标记：{name}",
+    "toastRemoved": "已移除游戏内标记。",
+    "toastCleared": "已清除 {n} 个标记。",
+    "playerUnavailable": "无法获取玩家位置。",
+    "ps5Offline": "PS5 离线",
+    "gameOpen": "游戏运行中",
+    "gameClosed": "游戏未运行",
+    "bridgeDash": "连接：—",
+    "bridgeWait": "等待连接",
+    "bridgeReady": "已连接游戏",
+    "bridgeLoading": "正在连接游戏",
+    "errConfig": "无法加载 config.json，已使用默认配置。",
+    "errMarkers": "无法加载 markers.json。",
+    "errCalib": "config.json 的校准数据无效，需要三个不共线的点。",
+    "errPrefix": "错误：",
+    "GAME_NOT_RUNNING": "GTA 6 未运行，请进入故事模式后重试。",
+    "BRIDGE_NOT_READY": "游戏连接尚未就绪，可能正在加载或版本不受支持。",
+    "INVALID_COORDS": "标记坐标无效。",
+    "NOT_SUPPORTED": "当前游戏版本暂不支持此功能。",
+    "GAME_IO_ERROR": "无法访问游戏内存，请重试。",
+    "NETWORK": "无法连接 PS5，请检查程序是否正在运行。"
+},
     pt: {
       searchPlaceholder: 'Buscar segredo, carta, local…',
       clearSearch: 'Limpar busca',
@@ -311,6 +416,144 @@
     other: ['Other', 'Other', 'Secrets']
   };
 
+  var CAT_ZH = {
+    "easteregg": "秘密与彩蛋",
+    "package": "隐藏包裹",
+    "treasure": "宝藏",
+    "underwater": "水下发现",
+    "bottle": "漂流瓶",
+    "card": "收藏卡片",
+    "loot": "黄色战利品箱",
+    "scoop": "SCOOP 集装箱",
+    "meteorite": "陨石",
+    "flamingo": "可卡因火烈鸟",
+    "waink": "WAiNK 扫描点",
+    "magazine": "杂志、书籍与漫画",
+    "bookswap": "图书交换点",
+    "playlist": "独家歌单",
+    "streetart": "Ahol 街头艺术",
+    "mural": "1010 壁画",
+    "clothing": "服装拾取点",
+    "doubloon": "金币",
+    "watch": "奢华腕表",
+    "vehicle": "特色载具",
+    "kenton": "Kenton 套装",
+    "weapon": "武器拾取点",
+    "safe": "保险箱",
+    "bank": "银行与金库",
+    "smash": "砸抢目标",
+    "store": "可抢劫商店",
+    "towatm": "可拖走的自动取款机",
+    "gang": "帮派活动",
+    "fence": "销赃点与喷漆店",
+    "kittylab": "猫砂实验室",
+    "payday": "短期贷款",
+    "event": "随机事件",
+    "stunt": "特技与飞车跳跃",
+    "bridge": "桥下飞行",
+    "knife": "侧飞挑战",
+    "basejump": "定点跳伞与高空跳伞",
+    "race": "竞速比赛",
+    "drone": "无人机计时赛",
+    "hoop": "篮球架",
+    "hunting": "狩猎",
+    "fishing": "钓鱼点",
+    "arcade": "电玩、台球与迷你高尔夫",
+    "range": "射击场",
+    "meditation": "冥想点",
+    "bret": "Bret 射击靶场",
+    "safehouse": "安全屋",
+    "shop": "商店与服务",
+    "food": "餐饮、酒吧与夜店",
+    "transport": "交通设施",
+    "building": "建筑与地标",
+    "civic": "警局、医院与政府机构",
+    "leisure": "休闲与运动",
+    "hotel": "酒店",
+    "nature": "自然景观",
+    "other": "其他"
+};
+  var GROUP_ZH = {'Todos':'全部','Segredos':'秘密','Colecionáveis':'收藏品','Crime':'犯罪','Atividades':'活动','Lugares':'地点','Outros':'其他'};
+  var TERMS_ZH = {
+    "Random event": "随机事件",
+    "Standout vehicle": "特色载具",
+    "Yellow Loot Box": "黄色战利品箱",
+    "Hidden package": "隐藏包裹",
+    "Safe": "保险箱",
+    "Meteorite": "陨石",
+    "Bus stop": "公交站",
+    "Easter Egg": "彩蛋",
+    "Weapon pickup": "武器拾取点",
+    "Scoop Container": "SCOOP集装箱",
+    "Under the bridge": "桥下飞行",
+    "Street food": "街头小吃",
+    "Magazine": "杂志",
+    "Stunt jump": "特技跳跃",
+    "Bar": "酒吧",
+    "EV charger": "电动车充电桩",
+    "Unique Weapon": "独特武器",
+    "Café and takeout": "咖啡与外卖",
+    "Ahol Street Art": "Ahol街头艺术",
+    "Basketball hoop": "篮球架",
+    "Open it with the Cut-Off Tool.": "使用切割工具打开。",
+    "Clothing Pickups": "服装拾取点",
+    "Hunting": "狩猎",
+    "Doubloon": "金币",
+    "Cocaine Flamingo": "可卡因火烈鸟",
+    "Convenience store": "便利店",
+    "WAiNK curiosity": "WAiNK奇观",
+    "Clothes shop": "服装店",
+    "Landmark": "地标",
+    "Treasure": "宝藏",
+    "Gas station": "加油站",
+    "Helipad": "直升机停机坪",
+    "Race": "竞速比赛",
+    "Drone race": "无人机竞速",
+    "Gang operation": "帮派活动",
+    "Knife flight": "侧飞挑战",
+    "Fishing spot": "钓鱼点",
+    "Parachuting": "跳伞",
+    "Luxury Watch": "奢华腕表",
+    "Food and drink": "餐饮",
+    "Parking Garage": "停车场",
+    "Smash 'n' Grab": "砸抢",
+    "ATM": "自动取款机",
+    "Underwater discovery": "水下发现",
+    "Station": "车站",
+    "Arcade": "电玩厅",
+    "WAiNK landmark": "WAiNK地标",
+    "Vehicle request": "载具请求",
+    "Vice City": "罪恶都市",
+    "Vice Beach": "罪恶海滩",
+    "Fragment": "碎片",
+    "Gold Doubloon": "金币",
+    "Electric Vehicle Charger": "电动车充电桩",
+    "Street Food Vendor": "街头小吃摊",
+    "roof": "屋顶",
+    "Scuba Gear": "潜水装备",
+    "phone box": "电话亭",
+    "rooftop": "天台",
+    "Mailbox": "邮箱",
+    "Cafe": "咖啡馆",
+    "Scuba Gear (dock)": "潜水装备（码头）",
+    "Baseball Bat": "棒球棍",
+    "garage": "车库",
+    "Office Safe": "办公室保险箱",
+    "Molotov Cocktails (crate)": "燃烧瓶（箱装）"
+};
+  function termZh(v) {
+    if (/^(Area|Área): /.test(v)) return '区域：' + termZh(v.slice(6));
+    return Object.prototype.hasOwnProperty.call(TERMS_ZH,v) ? TERMS_ZH[v] : v.replace(/ card$/, '卡片');
+  }
+  function titleZh(cat,raw) {
+    if (!cat || !CAT_ZH[cat.id]) return raw;
+    var i = raw.indexOf(': ');
+    return CAT_ZH[cat.id] + '：' + termZh(i < 0 ? raw : raw.slice(i+2));
+  }
+  function descZh(data) {
+    return (data.description_en || data.description || '').split(' · ').map(termZh).join(' · ');
+  }
+
   function t(key, vars) {
     var dict = I18N[lang] || I18N.pt;
     var s = (dict[key] !== undefined) ? dict[key] : (I18N.pt[key] !== undefined ? I18N.pt[key] : key);
@@ -324,20 +567,24 @@
 
   function catName(cat) {
     if (!cat) return '';
+    if (lang === 'zh') return CAT_ZH[cat.id] || cat.nameEn || cat.name;
     return lang === 'en' ? (cat.nameEn || cat.name) : cat.name;
   }
 
   function catGroupLabel(cat) {
     if (!cat) return '';
+    if (lang === 'zh') return groupLabel(cat.group);
     return lang === 'en' ? (cat.groupEn || GROUP_PT_TO_EN[cat.group] || cat.group) : cat.group;
   }
 
   function groupLabel(grpPt) {
+    if (lang === 'zh') return GROUP_ZH[grpPt] || grpPt;
     return lang === 'en' ? (GROUP_PT_TO_EN[grpPt] || grpPt) : grpPt;
   }
 
   function markerBaseName(m) {
     var raw = (m && m.data && (m.data.name || m.data.id)) || '';
+    if (lang === 'zh') return titleZh(m && m.data && catById[m.data.category], raw);
     if (lang !== 'en') return raw;
     var cat = m && m.data && catById[m.data.category];
     if (cat && cat.shortName && cat.shortEn) {
@@ -349,6 +596,7 @@
 
   function markerDesc(m) {
     if (!m || !m.data) return '';
+    if (lang === 'zh') return descZh(m.data);
     if (lang === 'en') {
       if (m.data.description_en) return m.data.description_en;
       return (m.data.description || '').replace(/Área:\s*/g, 'Area: ');
@@ -363,10 +611,10 @@
     var out = '';
     if (parts.length > 1) {
       var first = parts[0];
-      var keepFirst = first.indexOf('Área:') === 0 || first.indexOf('Area:') === 0;
+      var keepFirst = first.indexOf('区域：') === 0 || first.indexOf('Área:') === 0 || first.indexOf('Area:') === 0;
       out = (keepFirst ? parts : parts.slice(1)).join(' · ');
     } else {
-      if (d.indexOf('Área:') === 0 || d.indexOf('Area:') === 0 || d.length > 32 || /[.!?,;]/.test(d)) {
+      if (d.indexOf('区域：') === 0 || d.indexOf('Área:') === 0 || d.indexOf('Area:') === 0 || d.length > 32 || /[.!?,;]/.test(d)) {
         out = d;
       }
     }
@@ -470,7 +718,7 @@
         hideCollected: state.hideCollected,
         autoRemoveNear: state.autoRemoveNear,
         autoRemoveV2: true,
-        lang: lang
+        lang: lang, zhEdition: true
       }));
     } catch (e) { /* private mode / disabled storage: ignore */ }
   }
@@ -531,7 +779,7 @@
 
   function fmtInt(n) {
     var s = String(Math.round(n));
-    return s.replace(/\B(?=(\d{3})+(?!\d))/g, lang === 'en' ? ',' : '.');
+    return s.replace(/\B(?=(\d{3})+(?!\d))/g, lang === 'pt' ? '.' : ',');
   }
 
   function displayName(m) {
@@ -699,7 +947,7 @@
     }).addTo(map);
 
     if (cfg.attribution) {
-      L.control.attribution({ position: 'topright', prefix: 'Leaflet' }).addAttribution(String(cfg.attribution)).addTo(map);
+      L.control.attribution({ position: 'topright', prefix: 'Leaflet' }).addAttribution(String(cfg.attribution).replace('Mapa e marcadores:', '地图与标记：').replace(' e colaboradores, ', ' 及贡献者，').replace('(convertido)', '（已转换）')).addTo(map);
     }
 
     map.fitBounds(bounds);
@@ -712,7 +960,7 @@
   function updateCoords() {
     if (!map || !calib) return;
     var w = mapToWorld(map.getCenter());
-    var txt = 'X ' + fmt(w[0]) + '  Y ' + fmt(w[1]) + '  · zoom ' + map.getZoom();
+    var txt = 'X ' + fmt(w[0]) + '  Y ' + fmt(w[1]) + (lang === 'zh' ? '  · 缩放 ' : '  · zoom ') + map.getZoom();
     if (CALIB_MODE) {
       var px = map.project(map.getCenter(), maxZoom);
       txt += '  · pixel ' + fmt(px.x) + ', ' + fmt(px.y);
@@ -725,9 +973,9 @@
   function initCalibPanel() {
     if (!CALIB_MODE) return;
     var sec = el('div', 'calib');
-    sec.appendChild(el('div', 'section-title', 'Calibração'));
-    var add = el('button', 'btn btn-sm btn-wide', 'Registrar ponto');
-    var clr = el('button', 'btn btn-sm btn-wide', 'Limpar pontos');
+    sec.appendChild(el('div', 'section-title', '地图校准'));
+    var add = el('button', 'btn btn-sm btn-wide', '记录校准点');
+    var clr = el('button', 'btn btn-sm btn-wide', '清除校准点');
     var out = document.createElement('textarea');
     out.className = 'calib-out';
     out.setAttribute('readonly', 'readonly');
@@ -735,12 +983,12 @@
     add.type = clr.type = 'button';
     function render() { out.value = JSON.stringify({ points: calibPoints }, null, 1); }
     add.onclick = function () {
-      if (!state.player) { toast('err', 'Posição do jogador indisponível.'); return; }
+      if (!state.player) { toast('err', t('playerUnavailable')); return; }
       var px = map.project(map.getCenter(), maxZoom);
       calibPoints.push({ map: [Math.round(px.x * 10) / 10, Math.round(px.y * 10) / 10],
                          world: [Math.round(state.player.x * 100) / 100, Math.round(state.player.y * 100) / 100] });
       render();
-      toast('ok', 'Ponto ' + calibPoints.length + ' registrado.');
+      toast('ok', '已记录第 ' + calibPoints.length + ' 个校准点。');
     };
     clr.onclick = function () { calibPoints = []; render(); };
     sec.appendChild(add);
@@ -952,12 +1200,12 @@
       }
       var catObj = catById[d.category];
       catObj.count++;
-      var searchExtra = (catObj.nameEn || '') + ' ' + (catObj.shortEn || '');
+      var searchExtra = titleZh(catObj,d.name || '') + ' ' + descZh(d) + ' ' + groupLabel(catObj.group) + ' ' + (catObj.nameEn || '') + ' ' + (catObj.shortEn || '');
       var m = {
         data: d,
         leaflet: null,
         norm: normalize((d.name || '') + ' ' + searchExtra + ' ' + (d.description || '') + ' ' + (d.description_en || '')),
-        nameNorm: normalize((d.name || '') + ' ' + (catObj.shortEn || ''))
+        nameNorm: normalize(titleZh(catObj,d.name || '') + ' ' + (d.name || '') + ' ' + (catObj.shortEn || ''))
       };
       markers.push(m);
       markerById[d.id] = m;
@@ -2255,8 +2503,9 @@
   }
 
   function setLanguage(newLang, persist) {
-    lang = (newLang === 'en') ? 'en' : 'pt';
-    document.documentElement.lang = (lang === 'en') ? 'en' : 'pt-BR';
+    lang = newLang === 'zh' ? 'zh' : (newLang === 'en') ? 'en' : 'pt';
+    $('lang-zh').className = 'lang-btn' + (lang === 'zh' ? ' active' : '');
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : (lang === 'en') ? 'en' : 'pt-BR';
     if ($('lang-pt')) $('lang-pt').className = 'lang-btn' + (lang === 'pt' ? ' active' : '');
     if ($('lang-en')) $('lang-en').className = 'lang-btn' + (lang === 'en' ? ' active' : '');
 
@@ -2290,11 +2539,12 @@
       }
       if (!$('view-search').hidden) renderResults();
     }
-    request('POST', '/api/lang', { lang: lang }, function () {});
+    if (lang !== 'zh') request('POST', '/api/lang', { lang: lang }, function () {});
     if (persist) saveStore();
   }
 
   function bindUi() {
+    $('lang-zh').onclick = function () { setLanguage('zh', true); };
     $('btn-menu').onclick = togglePanel;
     if ($('lang-pt')) $('lang-pt').onclick = function () { setLanguage('pt', true); };
     if ($('lang-en')) $('lang-en').onclick = function () { setLanguage('en', true); };
@@ -2419,7 +2669,7 @@
   // ------------------------------------------------------------ boot
   function boot() {
     var store = loadStore();
-    if (store.lang === 'en' || store.lang === 'pt') lang = store.lang;
+    if (store.zhEdition && (store.lang === 'en' || store.lang === 'pt')) lang = store.lang;
     var hasStoredFilters = store.hidden && typeof store.hidden.length === 'number';
     if (hasStoredFilters) {
       for (var i = 0; i < store.hidden.length; i++) hidden[store.hidden[i]] = true;
@@ -2470,7 +2720,7 @@
   }
 
   if (!window.L) {
-    document.body.innerHTML = '<p style="padding:24px">Falha ao carregar o Leaflet (/static/vendor/leaflet/leaflet.js).</p>';
+    document.body.innerHTML = '<p style="padding:24px">无法加载 Leaflet (/static/vendor/leaflet/leaflet.js).</p>';
     return;
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot, false);

@@ -1,0 +1,2 @@
+zh/*.min.* -text
+build.cmd text eol=crlf
